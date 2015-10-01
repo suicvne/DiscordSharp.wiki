@@ -4,7 +4,7 @@ DiscordSharp allows you to change various aspects of your account's information 
 
 First, you must get an instance of your client's DiscordUserInformation like this.
 
-`DiscordUserInformation userInfo = client.ClientPrivateInformation;`
+`DiscordUserInformation userInfo = client.ClientPrivateInformation.Copy();`
 
 Second, just change the username value to what you want the new username to be
 
@@ -14,7 +14,7 @@ Finally, pass it into the client.ChangeBotInformation method.
 
 `client.ChangeBotInformation(newUserInfo);`
 
-Email and password updating are not currently supported.
+Email updating is currently not tested, password updating works now, just change the `DiscordUserInformation.password` field and the client will know and change this!
 
 # Changing Bot Profile Picture
 

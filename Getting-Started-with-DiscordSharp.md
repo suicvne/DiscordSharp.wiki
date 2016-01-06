@@ -38,7 +38,7 @@ public static void Main(string[] args)
         Console.WriteLine($"Connected! User: {e.user.user.username}.");
     };
     client.SendLoginRequest();
-    Thread t = new Thread(client.ConnectAndReadMessages);
+    Thread t = new Thread(client.Connect);
     t.Start();
     Console.ReadLine();
 }
@@ -50,7 +50,7 @@ Things start to get a little saucy when you start using lambdas when hooking up 
 
 Next, we actually do the logging in via the `SendLoginRequest()` function. In recent versions of *DiscordSharp*, despite the token being cached by the API you must still call this function to load the token from the `token_cache` file. In addition, if the `token_cache` file is deleted it will be recreated with a new login token. 
 
-Now, we create a `Thread` to handle the non-locking function `ConnectAndReadMessages()`. All you really need to know about that is that it's what makes *DiscordSharp* really tick. This handles websockets and actually initializing a connection to Discord. Once it's connected, the `Connected` event will fire off and you'll see that it prints the user that you logged in as! Great!
+Now, we create a `Thread` to handle the non-locking function `Connect()`. All you really need to know about that is that it's what makes *DiscordSharp* really tick. This handles websockets and actually initializing a connection to Discord. Once it's connected, the `Connected` event will fire off and you'll see that it prints the user that you logged in as! Great!
 
 ### Keeping it open?
 

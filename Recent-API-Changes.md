@@ -1,5 +1,9 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## `DiscordServer.owner_id`
+
+`owner_id` has been removed. Instead, please use `DiscordServer.owner` which will return a `DiscordMember` object of the owner of the server.
+
 ## `ChangeBotUsername`
 
 `ChangeBotUsername` has been renamed to `ChangeClientUsername`. Functionality is still the same.

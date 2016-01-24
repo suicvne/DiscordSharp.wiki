@@ -1,5 +1,9 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## `SendMessageToChannel`, `Channel.SendMessage`, `EditMessage`
+
+All 3 of these methods now return a `DiscordMessage` object.
+
 ## `DiscordServer.owner_id`
 
 `owner_id` has been removed. Instead, please use `DiscordServer.owner` which will return a `DiscordMember` object of the owner of the server.

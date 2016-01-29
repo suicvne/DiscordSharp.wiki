@@ -1,5 +1,20 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## Obsoletion of `DiscordUser`
+
+`DiscordUser` is now obsolete. `DiscordMember` will now house all of the properties associated with `DiscordUser`. Please don't hate me.
+
+* `DiscordUser.username` => `DiscordMember.Username`
+* `DiscordUser.id` => `DiscordMember.ID`
+* `DiscordUser.discriminator` => `DiscordMember.Discriminator`
+* `DiscordUser.avatar` => `DiscordMember.Avatar` (and two new functions associated with avatars, not tested though)
+* `DiscordUser.verified` => `DiscordMember.Verified`
+* `DiscordUser.email` => `DiscordMember.Email`
+* `DiscordUser.mute` => `DiscordMember.Muted`
+* `DiscordUser.deaf` => `DiscordMember.Deaf`
+
+Now, instead of needing to type `e.user.username` to get the username, you can simply do `e.Username`. `DiscordMember` is still passed into functions unchanged. 
+ 
 ## `SendMessageToChannel`, `Channel.SendMessage`, `EditMessage`
 
 All 3 of these methods now return a `DiscordMessage` object.

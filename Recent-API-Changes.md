@@ -1,5 +1,18 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## Casting `DiscordMessage.channel`
+
+Due to the new channel base/inheritence system, you will now need to cast to the proper Discord Channel type yourself. There are only two types of `DiscordChannel`s and you will need to pick the best depending on your situation.
+
+* `DiscordChannel` - regular standard text/voice chat channel.
+* `DiscordPrivateChannel` - DM.
+
+sry </3
+
+## `DiscordPrivateChannel.DiscordRecipient`
+
+`DiscordRecipient` inside of `DiscordPrivateChannel` has been replaced by the new/updated `DiscordMember` object.
+
 ## Obsoletion of `DiscordUser`
 
 `DiscordUser` is now obsolete. `DiscordMember` will now house all of the properties associated with `DiscordUser`. Please don't hate me.

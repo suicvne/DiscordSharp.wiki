@@ -1,6 +1,6 @@
 # Preface
 
-As of c0227a0f0f253c739f11873f59f358d3251c1725, voice now *almost* works. To test, you can do a simple voice Echo Client one on one with your bot. 
+Voice now *almost* works. To test, you can do a simple voice Echo Client one on one with your bot. 
 
 # Connecting to a Voice Channel
 

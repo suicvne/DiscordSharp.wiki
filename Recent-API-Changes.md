@@ -1,5 +1,18 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## `DeleteMessagesInChannel` => `DeleteMessagesFromClientInChannel`
+
+Another misleading method now renamed.
+
+## `DeleteAllMessagesInChannel`
+
+It was a really misleading method name, I know. Thus, I have decided to replace it with an excellent alternative provided by contributor @Siegen. The new method is `DeleteMultipleMessagesInChannel` and takes two arguments.
+
+* `DiscordChannel` object
+* `int` count (max 100, if you try to put in over 100 the API will lower it to 100.
+
+If you want to repeat this method go ahead. It's recommend you add some sleeping though to prevent rate limiting.
+
 ## Casting `DiscordMessage.channel`
 
 Due to the new channel base/inheritence system, you will now need to cast to the proper Discord Channel type yourself. There are only two types of `DiscordChannel`s and you will need to pick the best depending on your situation.

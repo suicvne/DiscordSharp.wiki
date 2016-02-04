@@ -1,5 +1,15 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## Message deletion methods
+
+The following changes have been made to various message deletion methods.
+
+* `DeletePrivateMessage` has been removed. Use a regular `DeleteMessage`
+* `DeleteMessage` now has an option to take a full `DiscordMessage` object. 
+ * You can still use the old method that goes by ID but, this only pulls message from the internal message log.
+* `DeleteMessagesFromClientInChannel` has been removed.
+* If you want to delete more than 100 messages, do not use `DeleteMultipleMessagesInChannel` as this cuts off at 100.
+
 ## `DeleteMessagesInChannel` => `DeleteMessagesFromClientInChannel`
 
 Another misleading method now renamed.

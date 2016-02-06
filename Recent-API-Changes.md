@@ -1,5 +1,15 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## `DiscordChannel` Property Name Updates
+
+The following changes have been recently made to the `DiscordChannel` object.
+
+* `DiscordChannel.name` -> `DiscordChannel.Name`
+* `DiscordChannel.topic` -> `DiscordChannel.Topic`
+* `DiscordChannel.id` -> `DiscordChannel.ID`
+* `DiscordChannel.icon` -> `DiscordChannel.Icon`
+* `DiscordChannel.type` -> `DiscordChannel.Type`
+ * `DiscordChannel.Type` is now also an enum, `ChannelType` with the following properties: `Text` or `Voice`.
 ## Message deletion methods
 
 The following changes have been made to various message deletion methods.

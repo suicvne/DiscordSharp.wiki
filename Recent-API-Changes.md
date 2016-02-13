@@ -1,5 +1,9 @@
 This section will hopefully contain the most recent *DiscordSharp* changes that may or may not (but probably will) break your bot's code.
 
+## `DiscordClient.RequestAllUsersOnStartup`
+
+By default, WebSocket ready will now be compressed and will **NOT** contain offline users. If you wish to have offline users pulled on startup, set this boolean to true. Startup will take significantly longer. 
+
 ## `DiscordChannel` Property Name Updates
 
 The following changes have been recently made to the `DiscordChannel` object.

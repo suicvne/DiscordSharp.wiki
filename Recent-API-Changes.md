@@ -14,6 +14,7 @@ The following changes have been recently made to the `DiscordChannel` object.
 * `DiscordChannel.icon` -> `DiscordChannel.Icon`
 * `DiscordChannel.type` -> `DiscordChannel.Type`
  * `DiscordChannel.Type` is now also an enum, `ChannelType` with the following properties: `Text` or `Voice`.
+
 ## Message deletion methods
 
 The following changes have been made to various message deletion methods.
